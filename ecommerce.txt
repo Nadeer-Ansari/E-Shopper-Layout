@@ -1,0 +1,9 @@
+mysql> use ecommerce
+ERROR 1049 (42000): Unknown database 'ecommerce'
+mysql> create database ecommerce
+    -> ;
+Query OK, 1 row affected (0.01 sec)
+
+mysql> use ecommerce
+Database changed
+mysql> exit

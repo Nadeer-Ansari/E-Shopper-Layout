@@ -1,0 +1,46 @@
+a {
+  color: #666 !important;
+}
+
+header a:hover {
+  color: #2c3e50 !important;
+}
+
+.main-menu {
+  background-color: lightgoldenrodyellow !important;
+}
+
+.slider-content {
+  padding-left: 110px;
+  padding-top: 123px;
+}
+
+.text-justify {
+  text-align: justify !important;
+}
+
+footer {
+  background-color: #000;
+  color: #fff;
+}
+
+footer a {
+  color: #ccc !important;
+}
+.copyright {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+}
+
+@media only screen and (max-width: 600px) {
+  .logo {
+    text-align: center;
+  }
+  .justify-content-end {
+    justify-content: center !important;
+  }
+  .slider-content {
+    display: none;
+  }
+}
